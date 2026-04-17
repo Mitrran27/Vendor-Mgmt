@@ -1,0 +1,98 @@
+.login-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  padding: 20px;
+}
+
+.login-bg {
+  position: fixed; inset: 0;
+  background: radial-gradient(ellipse at 30% 50%, rgba(79,110,247,0.12) 0%, transparent 60%),
+              radial-gradient(ellipse at 70% 20%, rgba(168,85,247,0.08) 0%, transparent 50%),
+              var(--bg);
+}
+
+.login-card {
+  background: var(--bg2);
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  padding: 40px;
+  width: 100%;
+  max-width: 420px;
+  position: relative;
+  z-index: 1;
+  box-shadow: 0 20px 60px rgba(0,0,0,0.5);
+}
+
+.login-logo {
+  text-align: center;
+  margin-bottom: 32px;
+}
+.login-logo-icon {
+  font-size: 40px;
+  display: block;
+  margin-bottom: 10px;
+}
+.login-logo h1 {
+  font-size: 24px;
+  font-weight: 800;
+  background: linear-gradient(135deg, var(--accent), var(--purple));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+.login-logo p {
+  color: var(--text3);
+  font-size: 13px;
+  margin-top: 4px;
+}
+
+.login-form { display: flex; flex-direction: column; gap: 16px; }
+
+.login-error {
+  background: var(--red-bg);
+  border: 1px solid rgba(239,68,68,0.3);
+  color: var(--red);
+  border-radius: var(--radius);
+  padding: 10px 14px;
+  font-size: 13px;
+}
+
+.demo-section {
+  margin-top: 24px;
+  padding-top: 20px;
+  border-top: 1px solid var(--border);
+}
+.demo-label {
+  font-size: 12px;
+  color: var(--text3);
+  text-align: center;
+  margin-bottom: 10px;
+}
+.demo-btns {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+.demo-btn {
+  background: var(--bg3);
+  border: 1px solid var(--border);
+  color: var(--text2);
+  padding: 7px;
+  font-size: 12px;
+  border-radius: var(--radius);
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.15s;
+}
+.demo-btn:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.catalog-link {
+  text-align: center;
+  margin-top: 16px;
+  font-size: 13px;
+}

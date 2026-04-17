@@ -1,0 +1,68 @@
+.dash-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 20px;
+  margin-top: 20px;
+}
+@media (max-width: 900px) { .dash-grid { grid-template-columns: 1fr; } }
+
+.card-header {
+  display: flex; align-items: center; justify-content: space-between;
+  margin-bottom: 16px; flex-wrap: wrap; gap: 10px;
+}
+.card-title { font-size: 15px; font-weight: 600; }
+
+.period-tabs { display: flex; gap: 4px; }
+.period-tab {
+  padding: 5px 12px; font-size: 12px; border-radius: 20px;
+  background: var(--bg3); border: 1px solid var(--border);
+  color: var(--text2); cursor: pointer; transition: all 0.15s;
+}
+.period-tab.active { background: var(--accent-glow); color: var(--accent); border-color: var(--accent); }
+.period-tab:hover:not(.active) { color: var(--text); }
+
+.mini-chart { min-height: 160px; display: flex; align-items: flex-end; }
+
+.bar-chart {
+  display: flex;
+  align-items: flex-end;
+  gap: 6px;
+  width: 100%;
+  min-height: 150px;
+  padding-bottom: 28px;
+  position: relative;
+  overflow-x: auto;
+}
+.bar-col {
+  display: flex; flex-direction: column; align-items: center;
+  gap: 4px; flex: 1; min-width: 40px;
+  position: relative;
+}
+.bar {
+  width: 100%; max-width: 40px;
+  background: linear-gradient(180deg, var(--accent), var(--accent2));
+  border-radius: 4px 4px 0 0;
+  transition: height 0.4s ease;
+  min-height: 4px;
+}
+.bar-value {
+  font-size: 10px; color: var(--text3); font-family: var(--mono);
+  white-space: nowrap;
+}
+.bar-label {
+  position: absolute; bottom: -24px;
+  font-size: 10px; color: var(--text3);
+  white-space: nowrap; transform: rotate(-30deg);
+  transform-origin: top center;
+}
+
+.top-supplier-row {
+  display: flex; align-items: center; gap: 12px;
+  padding: 10px 0; border-bottom: 1px solid var(--border);
+}
+.top-supplier-row:last-child { border-bottom: none; }
+.ts-rank { font-size: 12px; color: var(--text3); width: 24px; font-weight: 600; }
+.ts-info { flex: 1; }
+.ts-name { font-size: 14px; font-weight: 500; }
+.ts-orders { font-size: 12px; color: var(--text3); }
+.ts-spend { font-family: var(--mono); font-size: 13px; font-weight: 600; color: var(--green); }

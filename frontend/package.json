@@ -1,0 +1,20 @@
+{
+  "name": "vendor-mgmt-frontend",
+  "version": "1.0.0",
+  "description": "Vendor/Supplier Management System Frontend",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@solidjs/router": "^0.13.0",
+    "solid-js": "^1.8.10",
+    "chart.js": "^4.4.0",
+    "axios": "^1.6.2"
+  },
+  "devDependencies": {
+    "vite": "^5.0.8",
+    "vite-plugin-solid": "^2.8.0"
+  }
+}

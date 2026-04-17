@@ -1,0 +1,101 @@
+.invoice-preview {
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 32px;
+  margin-top: 4px;
+}
+
+.inv-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 28px;
+  padding-bottom: 20px;
+  border-bottom: 2px solid var(--accent);
+}
+.inv-title {
+  font-size: 28px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  color: var(--accent);
+}
+.inv-number {
+  font-family: var(--mono);
+  font-size: 14px;
+  color: var(--text2);
+  margin-top: 4px;
+}
+.inv-meta {
+  text-align: right;
+  font-size: 13px;
+  color: var(--text2);
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.inv-label { font-weight: 600; color: var(--text3); margin-right: 6px; }
+
+.inv-parties {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  margin-bottom: 24px;
+}
+.inv-party-label {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  color: var(--text3);
+  margin-bottom: 8px;
+  text-transform: uppercase;
+}
+.inv-party-name { font-size: 16px; font-weight: 700; margin-bottom: 4px; }
+.inv-party-detail { font-size: 13px; color: var(--text2); }
+
+.inv-table {
+  width: 100%;
+  margin-bottom: 20px;
+}
+.inv-table thead th {
+  background: var(--bg2);
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--text3);
+}
+.inv-table tbody td { font-size: 13px; }
+
+.inv-totals {
+  margin-left: auto;
+  width: 280px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.inv-total-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 14px;
+  padding: 6px 0;
+  border-bottom: 1px solid var(--border);
+}
+.inv-grand-total {
+  font-size: 18px;
+  font-weight: 700;
+  border-bottom: 2px solid var(--accent);
+  padding-bottom: 10px;
+  color: var(--accent);
+}
+
+.inv-footer {
+  margin-top: 24px;
+  padding-top: 16px;
+  border-top: 1px solid var(--border);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.inv-notes { font-size: 13px; color: var(--text2); }
+.inv-terms { font-size: 12px; color: var(--text3); font-style: italic; }
